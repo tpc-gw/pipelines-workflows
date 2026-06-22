@@ -93,7 +93,7 @@ jobs:
           echo "PIPELINES_BINARY_URL=$PIPELINES_BINARY_URL" >> $GITHUB_ENV
 
       - name: Checkout Pipelines Credentials
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-credentials
           repository: ${{ env.PIPELINES_CREDENTIALS_REPO }}
@@ -142,7 +142,7 @@ jobs:
 
       - name: Checkout Pipelines Actions
         id: checkout_actions
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-actions
           repository: ${{ env.PIPELINES_ACTIONS_REPO }}
@@ -165,7 +165,7 @@ jobs:
           gh pr comment $pull_number -b "$msg" -R $GITHUB_ORG || true # || true incase this fails on a non-PR run
 
       - name: Check out repo code
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -221,7 +221,7 @@ jobs:
           echo "PIPELINES_BINARY_URL=$PIPELINES_BINARY_URL" >> $GITHUB_ENV
 
       - name: Checkout Pipelines Credentials
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-credentials
           repository: ${{ env.PIPELINES_CREDENTIALS_REPO }}
@@ -260,7 +260,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-actions
           repository: ${{ env.PIPELINES_ACTIONS_REPO }}
@@ -268,7 +268,7 @@ jobs:
           token: ${{ env.PIPELINES_ACTIONS_REPO == 'gruntwork-io/pipelines-actions' && steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN || steps.pipelines-customer-org-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -422,7 +422,7 @@ jobs:
           echo "PIPELINES_BINARY_URL=$PIPELINES_BINARY_URL" >> $GITHUB_ENV
 
       - name: Checkout Pipelines Credentials
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-credentials
           repository: ${{ env.PIPELINES_CREDENTIALS_REPO }}
@@ -453,7 +453,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-actions
           repository: ${{ env.PIPELINES_ACTIONS_REPO }}
@@ -461,7 +461,7 @@ jobs:
           token: ${{ env.PIPELINES_ACTIONS_REPO == 'gruntwork-io/pipelines-actions' && steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN || steps.pipelines-customer-org-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -538,7 +538,7 @@ jobs:
           echo "PIPELINES_BINARY_URL=$PIPELINES_BINARY_URL" >> $GITHUB_ENV
 
       - name: Checkout Pipelines Credentials
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-credentials
           repository: ${{ env.PIPELINES_CREDENTIALS_REPO }}
@@ -569,7 +569,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-actions
           repository: ${{ env.PIPELINES_ACTIONS_REPO }}
@@ -577,7 +577,7 @@ jobs:
           token: ${{ env.PIPELINES_ACTIONS_REPO == 'gruntwork-io/pipelines-actions' && steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN || steps.pipelines-customer-org-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: infra-live-repo
           fetch-depth: 0
@@ -650,7 +650,7 @@ jobs:
           echo "PIPELINES_BINARY_URL=$PIPELINES_BINARY_URL" >> $GITHUB_ENV
 
       - name: Checkout Pipelines Credentials
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-credentials
           repository: ${{ env.PIPELINES_CREDENTIALS_REPO }}
@@ -681,7 +681,7 @@ jobs:
           api_base_url: ${{ inputs.api_base_url }}
 
       - name: Checkout Pipelines Actions
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: pipelines-actions
           repository: ${{ env.PIPELINES_ACTIONS_REPO }}
@@ -689,7 +689,7 @@ jobs:
           token: ${{ env.PIPELINES_ACTIONS_REPO == 'gruntwork-io/pipelines-actions' && steps.pipelines-gruntwork-read-token.outputs.PIPELINES_TOKEN || steps.pipelines-customer-org-read-token.outputs.PIPELINES_TOKEN }}
 
       - name: Check out repo code
-        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
         with:
           path: infra-live-repo
           fetch-depth: 0
